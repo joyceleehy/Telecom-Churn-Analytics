@@ -175,24 +175,30 @@ Five consistent churn drivers were identified through SQL analysis and confirmed
 ---
 
 ## 📁 Repository Structure
+
+```text
 telecom-churn-analytics/
 │
-├── data/                              # Raw dataset
-├── charts/                            # Generated EDA & SHAP chart images
-├── screenshots/                       # Dashboard screenshots for README
-├── churn_exploration.sql              # SQL queries with findings & business reasoning
-├── load_data.py                       # Loads CSV into SQLite
-├── eda_charts.py                      # Generates EDA visualizations
-├── train_model.py                     # Trains and saves the churn prediction model
-├── shap_explain.py                    # Generates SHAP explainability chart
-├── ai_agent.py                        # Standalone AI chat agent (terminal version)
-├── app.py                             # Streamlit dashboard (main application)
-├── telecom_churn.db                   # SQLite database
-├── churn_model.pkl                    # Saved trained model
-├── scaler.pkl                         # Saved feature scaler
-├── model_columns.pkl                  # Saved model column reference
-├── requirements.txt                   # Python dependencies
+├── data/                    # Raw telecom churn dataset
+├── charts/                  # EDA and SHAP visualization outputs
+├── screenshots/             # Dashboard screenshots for README
+│
+├── churn_exploration.sql    # SQL analysis with business insights
+├── load_data.py             # Import CSV into SQLite database
+├── eda_charts.py            # Generate exploratory data analysis charts
+├── train_model.py           # Train and save churn prediction model
+├── shap_explain.py          # Generate SHAP explainability visualizations
+├── ai_agent.py              # AI-powered analytics chat agent (terminal)
+├── app.py                   # Streamlit dashboard application
+│
+├── telecom_churn.db         # SQLite database
+├── churn_model.pkl          # Trained machine learning model
+├── scaler.pkl               # Saved feature scaler
+├── model_columns.pkl        # Feature column reference
+│
+├── requirements.txt         # Python dependencies
 └── README.md
+```
 
 ---
 
