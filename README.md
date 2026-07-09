@@ -50,12 +50,17 @@ Using:
 
 # 🚀 Live Demo
 
-## 👉 Try the Interactive Dashboard
+🌐 **Try the Interactive Telecom Churn Analytics Platform**
 
-🔗 https://telecom-churn-analytics-jkqoc5w6txg7vcqfc36p5z.streamlit.app/
+👉 [Launch Live App](https://telecom-churn-analytics-jkqoc5w6txg7vcqfc36p5z.streamlit.app/)
 
-No installation required.
+Explore:
+- 📊 Customer churn insights
+- 🤖 Churn prediction
+- 🧠 SHAP explainability
+- 💬 AI analytics assistant
 
+> ⏳ Note: The application may take 30–60 seconds to load on the first visit because it is hosted on Streamlit Cloud's free tier.
 ---
 
 # 📊 Dataset
