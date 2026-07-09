@@ -1,224 +1,205 @@
-# AI-Powered Telecom Churn Analytics Platform
+# Telecom Customer Churn Analytics Dashboard
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![SHAP](https://img.shields.io/badge/SHAP-FF6F00?style=for-the-badge)
-![LangChain](https://img.shields.io/badge/LangChain-000000?style=for-the-badge)
-![Groq](https://img.shields.io/badge/Groq-000000?style=for-the-badge)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/Predictive_Analytics-scikit--learn-F7931E?style=for-the-badge)
 
-An end-to-end customer analytics platform that helps telecom businesses understand **why customers churn, predict future churn risks, and identify actionable retention opportunities** using SQL, Python, Machine Learning, Explainable AI, and Generative AI.
+An analytics project that explores telecom customer churn patterns, identifies key factors contributing to customer loss, and builds an interactive dashboard to support customer retention decisions.
+
+This project combines:
+
+- SQL analysis
+- Python data analytics
+- Predictive analytics
+- Explainable insights
+- AI-assisted data exploration
+
+to transform raw customer data into actionable business recommendations.
 
 ---
 
 # 🎯 Business Problem
 
-Customer churn directly impacts recurring revenue for subscription-based businesses.
+Customer churn is a major challenge for subscription-based businesses.
 
-Instead of reacting after customers leave, businesses need to identify high-risk customers early and understand the factors influencing churn.
+When customers leave, companies lose recurring revenue and valuable customer relationships.
 
-This project builds an AI-powered analytics platform to answer three key business questions:
+This project aims to answer three key business questions:
 
-## 1️⃣ What customer segments have the highest churn risk?
+### 1. Which customer segments have higher churn rates?
 
 Using:
 
-- SQL business analysis
-- Exploratory Data Analysis (EDA)
+- SQL analysis
+- Customer segmentation
+- Exploratory data analysis
 
 ---
 
-## 2️⃣ Which customers are most likely to churn?
+### 2. What factors contribute to customer churn?
 
 Using:
 
-- Machine Learning prediction models
-- Customer risk scoring
+- Customer behaviour analysis
+- Data visualization
+- Feature importance analysis
 
 ---
 
-## 3️⃣ Why are customers likely to churn?
+### 3. Which customers may require retention attention?
 
 Using:
 
-- SHAP Explainable AI
-- Generative AI analytics assistant
+- Predictive analytics
+- Customer risk identification
 
 ---
 
 # 🚀 Live Demo
 
-🌐 **Try the Interactive Telecom Churn Analytics Platform**
+🌐 **Try the Interactive Dashboard**
 
 👉 [Launch Live App](https://telecom-churn-analytics-jkqoc5w6txg7vcqfc36p5z.streamlit.app/)
 
-Explore:
-- 📊 Customer churn insights
-- 🤖 Churn prediction
-- 🧠 SHAP explainability
-- 💬 AI analytics assistant
+> ⏳ The app may take 30–60 seconds to wake up on the first visit due to Streamlit Cloud free tier limitations.
 
-> ⏳ Note: The application may take 30–60 seconds to load on the first visit because it is hosted on Streamlit Cloud's free tier.
 ---
 
 # 📊 Dataset
 
 **Source:** Kaggle — Telco Customer Churn Dataset
 
-Dataset contains approximately:
+This project uses a telecom customer dataset containing customer demographic information, service details, account information, and churn status.
 
-- 7,000 customer records
-- 21 customer attributes
+## Dataset Overview
 
-Features include:
+- **Records:** 7,043 customers
+- **Features:** 21 customer attributes
+- **Target Variable:** Customer churn status (Yes / No)
 
-- Contract type
-- Payment method
-- Internet service
-- Customer tenure
-- Monthly charges
-- Total charges
-- Churn status (Yes / No)
+## Key Data Fields
+
+| Category | Examples |
+|---|---|
+| Customer Information | Gender, Senior Citizen, Partner, Dependents |
+| Service Information | Internet Service, Phone Service, Streaming Services |
+| Account Information | Contract Type, Payment Method, Paperless Billing |
+| Customer Value | Monthly Charges, Total Charges, Tenure |
+| Business Outcome | Customer Churn Status |
+
+The dataset was analyzed to identify customer behaviour patterns, understand churn drivers, and develop a retention-focused analytics solution.
 
 ---
 
-# 🛠 Technology Stack
+# 🛠 Tools & Skills Demonstrated
 
 | Area | Tools |
-|------|------|
-| Data Storage | SQLite |
+|---|---|
 | Data Analysis | SQL, Python (pandas) |
-| Data Visualization | matplotlib, seaborn, Streamlit |
-| Machine Learning | scikit-learn |
-| Model Explainability | SHAP |
-| Generative AI | LangChain + Groq (Llama 3.1 8B Instant) |
-| Application | Streamlit |
+| Database | SQLite |
+| Data Visualization | matplotlib, seaborn |
+| Dashboard Development | Streamlit |
+| Predictive Analytics | scikit-learn |
+| AI Assistant | LangChain + Groq |
+
+---
+# 🔄 Project Workflow
+
+## 1. Data Preparation
+
+The raw telecom customer dataset was prepared for analysis by:
+
+- Loading customer data into SQLite database
+- Cleaning and transforming data
+- Preparing structured data for SQL analysis and modelling
 
 ---
 
-# 🏗 Solution Architecture
-
-```text
-                    CSV Dataset
-                         │
-                         ▼
-                 SQLite Database
-                         │
-        ┌────────────────┼────────────────┐
-        │                │                │
-        ▼                ▼                ▼
- SQL Business      Python EDA       Machine Learning
- Analysis          Analysis          Prediction
-        │                │                │
-        └────────────────┼────────────────┘
-                         │
-                         ▼
-              SHAP Explainability
-                         │
-                         ▼
-             LangChain + Groq AI Agent
-                         │
-                         ▼
-              Streamlit Analytics App
-```
-
----
-
-# 🔄 End-to-End Analytics Workflow
-
-## 1. Data Engineering & Preparation
-
-The raw telecom customer dataset was transformed into an analytics-ready format.
-
-Activities:
-
-- Loaded CSV data into SQLite database
-- Structured data for analytical querying
-- Cleaned missing values
-- Prepared features for machine learning
-
----
-
-## 2. SQL Business Analysis
+# 2. SQL Customer Analysis
 
 SQL was used to explore customer churn patterns and identify business drivers.
 
-Analysis included:
+Analysis performed:
 
 - Overall churn rate
 - Churn by contract type
 - Churn by payment method
-- Churn by tenure cohort
+- Churn by customer tenure
 - Churn by internet service type
-- Churn by senior citizen status
-- High-risk customer segmentation
+- Churn by customer segments
+
+Example business questions:
+
+> Which customer groups have the highest churn rate?
+
+> Are short-term customers more likely to leave?
+
+> Which services are associated with higher churn?
 
 ---
 
-## 3. Exploratory Data Analysis (EDA)
+# 3. Exploratory Data Analysis (EDA)
 
-Python visualizations were created to identify:
+Python was used to visualize customer behaviour and identify patterns between churned and retained customers.
 
-- Customer behaviour patterns
-- Revenue-related churn indicators
-- Relationships between customer characteristics and churn
-- Potential retention opportunities
+Analysis included:
+
+- Customer demographics
+- Service usage patterns
+- Revenue-related indicators
+- Customer tenure trends
+- Churn distribution
 
 ---
-# 4. Churn Prediction Model
 
-Machine learning models were developed to predict customers with a higher probability of churn.
+# 4. Predictive Analytics
 
-## Models Evaluated
+A predictive model was developed to identify customers who may have a higher likelihood of churn.
+
+The model helps answer:
+
+> "Which customers should the business prioritize for retention efforts?"
+
+Model used:
 
 - Logistic Regression
-- Random Forest
 
-## Model Development Process
+The model was evaluated based on its ability to identify customers who actually churned.
 
-The workflow included:
+Result:
 
-- Feature preparation
-- Train-test split
-- Feature scaling
-- Model training
-- Model comparison
-- Handling class imbalance using class weighting
+- Recall: **78%**
 
-## Model Selection
-
-The final model selected was:
-
-**Logistic Regression with class balancing**
-
-The model prioritizes identifying customers who are likely to churn, making it more suitable for a customer retention use case where missing high-risk customers has a higher business impact.
+A higher recall was prioritized because identifying potential churn customers is more valuable for retention actions.
 
 ---
 
-# 5. Explainable AI (SHAP)
+# 5. Understanding Churn Drivers
 
-Machine learning predictions alone are not enough for business decision-making.
+Model interpretation techniques were used to understand which factors contribute most to churn risk.
 
-SHAP (SHapley Additive exPlanations) was used to explain:
+Key drivers identified:
 
-- Which factors influence churn predictions
-- Why specific customers are classified as high-risk
-- Which customer characteristics contribute most to churn risk
+- Contract type
+- Customer tenure
+- Payment method
+- Internet service type
+- Customer segment
 
-This improves transparency and allows business teams to understand the reasoning behind model predictions.
+These insights help translate analytical results into actionable business strategies.
 
 ---
 
 # 6. AI Analytics Assistant
 
-A Generative AI-powered analytics assistant was developed using:
+A lightweight AI assistant was built to allow users to explore customer insights using natural language questions.
+
+Powered by:
 
 - LangChain
-- Groq LLM (Llama 3.1 8B Instant)
-
-The assistant allows non-technical users to explore customer churn insights using natural language questions.
+- Groq LLM
 
 Example questions:
 
@@ -226,26 +207,24 @@ Example questions:
 
 > Why are month-to-month customers more likely to leave?
 
-> Which payment method has the highest churn?
+> What are the main reasons customers churn?
 
-The AI agent converts business questions into data-driven responses and helps make analytics more accessible.
-
-AI-generated responses were validated against SQL analysis results before being used for business interpretation.
+The assistant helps non-technical users interact with data and discover insights more easily.
 
 ---
 
-# 7. Interactive Dashboard
+# 📊 Interactive Dashboard
 
-A Streamlit application was developed to combine analytics, machine learning, and AI capabilities into one interactive platform.
+The Streamlit dashboard combines analysis, prediction, and AI-assisted insights in one application.
 
-## Dashboard Components
+## Dashboard Features
 
-### 📊 Customer Churn Overview
+### 📈 Customer Churn Overview
 
-Provides:
+Displays:
 
 - Total customers
-- Churn customers
+- Churned customers
 - Overall churn rate
 - Customer distribution
 
@@ -253,55 +232,108 @@ Provides:
 
 ### 🔍 Churn Driver Analysis
 
-Shows:
+Provides insights into:
 
-- Key churn patterns
 - High-risk customer segments
-- Behavioural trends
+- Behaviour patterns
+- Main churn factors
 
 ---
 
-### 🤖 Churn Prediction Tool
+### 🤖 Customer Risk Prediction
 
 Allows users to:
 
-- Enter customer information
-- Generate churn probability
-- Identify customers requiring retention attention
+- Input customer information
+- Generate churn risk prediction
+- Identify customers requiring attention
 
 ---
 
-### 🧠 SHAP Explainability
+### 🧠 Explainable Insights
 
-Provides:
+Shows:
 
-- Feature importance
-- Prediction explanations
-- Understanding of churn drivers
+- Important churn factors
+- Reasons behind customer risk predictions
 
 ---
 
 ### 💬 AI Analytics Assistant
 
-Enables users to:
-
-- Ask questions naturally
-- Explore customer insights
-- Receive AI-generated explanations
+Allows users to ask questions about churn patterns through natural language.
 
 ---
 
-# ✨ Dashboard Features
+# 🖼 Dashboard Screenshots
 
-- Executive KPI dashboard
-- Customer churn analysis
-- SQL-driven business insights
-- Customer risk prediction
-- SHAP model explanations
-- AI-powered analytics assistant
+## 1. Executive Overview Dashboard
+
+The overview page provides a high-level view of customer churn performance.
+
+Includes:
+
+- Total customers
+- Churn rate
+- Customer distribution
+- Key KPIs
+
+![Dashboard Overview](screenshots/overview.png)
+
 
 ---
 
+## 2. Churn Driver Analysis
+
+This page highlights the main factors contributing to customer churn.
+
+Includes:
+
+- Churn by contract type
+- Churn by payment method
+- Churn by customer segment
+- Behaviour patterns
+
+![Churn Drivers](screenshots/churn_drivers.png)
+
+
+---
+
+## 3. Customer Churn Prediction
+
+Users can enter customer information and generate churn risk predictions.
+
+Purpose:
+
+- Identify potential high-risk customers
+- Support proactive retention actions
+
+![Churn Prediction](screenshots/prediction.png)
+
+
+---
+
+## 4. SHAP Explainability
+
+Shows the factors influencing churn predictions.
+
+Purpose:
+
+- Improve transparency
+- Explain why customers are classified as higher risk
+
+![SHAP Explainability](screenshots/shap.png)
+
+
+---
+
+## 5. AI Analytics Assistant
+
+Allows users to ask business questions and receive data-driven insights.
+
+![AI Assistant](screenshots/ai_assistant.png)
+
+---
 # 📈 Key Business Insights
 
 ## Overall Churn Rate
@@ -310,126 +342,71 @@ Enables users to:
 
 **1,869 out of 7,043 customers churned**
 
-The high churn rate highlights a significant customer retention challenge and demonstrates the importance of proactive churn prediction.
+The analysis shows a significant customer retention opportunity, with more than one-quarter of customers leaving the service.
 
 ---
 
-# Top Churn Drivers Identified
+# Main Churn Drivers
 
-The following churn drivers were consistently identified through:
+The following factors were identified through SQL analysis, customer segmentation, and predictive model interpretation.
 
-- SQL analysis
-- Exploratory data analysis
-- Machine learning interpretation using SHAP
-
-| Driver | Highest-Risk Segment | Churn Rate | Lowest-Risk Segment | Churn Rate |
-|---|---|---:|---|---:|
-| Contract Type | Month-to-month | 42.71% | Two-year Contract | 2.83% |
-| Internet Service | Fiber Optic | 41.89% | No Internet Service | 7.40% |
-| Payment Method | Electronic Check | 45.29% | Credit Card (Automatic) | 15.24% |
-| Customer Tenure | 0–12 Months | 47.44% | 49+ Months | 9.51% |
-| Senior Citizen Status | Senior Citizens | 41.68% | Non-Seniors | 23.61% |
-
----
-
-# 🤖 Machine Learning Performance
-
-The final production model:
-
-**Logistic Regression with class balancing**
-
-| Metric | Result |
-|---|---:|
-| Recall | 78% |
-| Objective | Identify customers likely to churn |
-
-Recall was prioritized because the business objective is to identify as many potential churn customers as possible before they leave.
+| Factor | Higher-Risk Segment | Churn Rate |
+|---|---|---:|
+| Contract Type | Month-to-month customers | 42.71% |
+| Payment Method | Electronic check users | 45.29% |
+| Customer Tenure | Customers within first 12 months | 47.44% |
+| Internet Service | Fiber optic customers | 41.89% |
+| Customer Segment | Senior citizens | 41.68% |
 
 ---
 
 # 💡 Business Recommendations
 
-Based on the analysis:
+Based on the analysis, the following retention opportunities were identified:
 
-## 1. Contract Retention Strategy
+## 1. Encourage Long-Term Contracts
 
-Encourage month-to-month customers to upgrade to longer-term contracts through:
+Month-to-month customers have a significantly higher churn rate.
 
-- Loyalty benefits
-- Contract incentives
-- Retention campaigns
+Recommended actions:
 
----
-
-## 2. Payment Method Optimization
-
-Encourage customers using electronic checks to adopt automatic payment methods to reduce friction and improve retention.
+- Introduce loyalty incentives
+- Encourage annual or longer-term plans
+- Improve contract value perception
 
 ---
 
-## 3. Early Customer Engagement
+## 2. Improve Early Customer Experience
 
 Customers within their first 12 months show the highest churn risk.
 
 Recommended actions:
 
-- Improve onboarding experience
+- Strengthen onboarding journey
 - Increase early engagement
 - Provide proactive customer support
 
 ---
 
-## 4. Premium Segment Retention
+## 3. Review Payment Experience
 
-Fiber optic customers show higher churn despite being a premium service segment.
-
-Recommended actions:
-
-- Review service satisfaction
-- Monitor pricing concerns
-- Improve customer experience
-
----
-
-## 5. Targeted Customer Retention
-
-Senior citizens represent a higher-risk segment.
+Electronic check users show higher churn rates.
 
 Recommended actions:
 
-- Provide personalized support
-- Develop targeted communication strategies
-
----
-# 🖼 Screenshots
-
-## Executive Dashboard
-
-![Dashboard Overview](screenshots/overview.png)
+- Encourage automatic payment adoption
+- Reduce payment friction
+- Improve billing experience
 
 ---
 
-## Churn Driver Analysis
+## 4. Monitor High-Risk Customer Segments
 
-![Churn Drivers](screenshots/churn_drivers.png)
+Additional attention should be given to:
 
----
-
-## Customer Churn Prediction
-
-![Churn Prediction](screenshots/prediction.png)
-
----
-
-## SHAP Explainability
-
-![SHAP Explainability](screenshots/shap.png)
-
----
-
-## AI Analytics Assistant
-
-![AI Assistant](screenshots/ai_assistant.png)
+- Fiber optic customers
+- Senior customer groups
+- Customers with short tenure
 
 ---
 
@@ -437,25 +414,26 @@ Recommended actions:
 
 ```text
 telecom-churn-analytics/
+
 │
-├── data/                         # Raw telecom churn dataset
-├── charts/                       # Generated EDA and SHAP charts
-├── screenshots/                  # Dashboard screenshots
+├── data/                    # Raw telecom churn dataset
+├── charts/                  # Generated analysis charts
+├── screenshots/             # Dashboard screenshots
 │
-├── churn_exploration.sql         # SQL analysis and business findings
-├── load_data.py                  # Load CSV data into SQLite database
-├── eda_charts.py                 # Generate exploratory analysis charts
-├── train_model.py                # Train and save churn prediction model
-├── shap_explain.py               # Generate SHAP explainability charts
-├── ai_agent.py                   # AI-powered analytics assistant
-├── app.py                        # Streamlit dashboard application
+├── churn_exploration.sql    # SQL analysis queries
+├── load_data.py             # Load dataset into SQLite
+├── eda_charts.py            # Generate EDA visualizations
+├── train_model.py           # Train churn prediction model
+├── shap_explain.py           # Generate model explanation charts
+├── ai_agent.py              # AI analytics assistant
+├── app.py                   # Streamlit dashboard application
 │
-├── telecom_churn.db              # SQLite database
-├── churn_model.pkl               # Saved trained ML model
-├── scaler.pkl                    # Saved feature scaler
-├── model_columns.pkl             # Saved model feature columns
+├── telecom_churn.db         # SQLite database
+├── churn_model.pkl          # Saved prediction model
+├── scaler.pkl               # Feature scaler
+├── model_columns.pkl        # Model feature reference
 │
-├── requirements.txt              # Python dependencies
+├── requirements.txt         # Python dependencies
 └── README.md
 ```
 
@@ -463,25 +441,25 @@ telecom-churn-analytics/
 
 # ⚙️ Run Locally
 
-## 1. Clone Repository
+## Clone Repository
 
 ```bash
 git clone https://github.com/joyceleehy/Telecom-Churn-Analytics.git
 ```
 
-## 2. Navigate to Project Folder
+## Navigate to Project Folder
 
 ```bash
 cd Telecom-Churn-Analytics
 ```
 
-## 3. Install Dependencies
+## Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-## 4. Launch Streamlit Dashboard
+## Launch Dashboard
 
 ```bash
 streamlit run app.py
@@ -489,39 +467,26 @@ streamlit run app.py
 
 ---
 
-# 📌 Future Improvements
-
-Potential enhancements:
-
-- Add real-time customer churn monitoring
-- Connect dashboard with cloud databases
-- Automate retention alerts using workflow automation tools
-- Improve prediction accuracy with additional algorithms
-- Add customer lifetime value (CLV) analysis
-- Integrate real-time CRM data sources
-
----
-
-# 📚 Key Learning Outcomes
+# 📚 Skills Demonstrated
 
 Through this project, I developed experience in:
 
-- SQL-based business analysis
+- SQL business analysis
 - Data cleaning and preparation
+- Customer segmentation analysis
 - Exploratory data analysis
-- Machine learning classification
-- Model evaluation and class imbalance handling
-- Explainable AI using SHAP
-- Generative AI integration
-- Building interactive analytics applications with Streamlit
+- Dashboard development
+- Predictive analytics
+- Explainable insights
+- AI-assisted analytics exploration
 
 ---
 
 # 👤 Author
 
-## Joyce Lee
+**Joyce Lee**
 
-Data Analyst | Business Intelligence | AI-Powered Analytics
+Data Analyst | Business Intelligence | Analytics
 
 🔗 GitHub  
 https://github.com/joyceleehy
@@ -531,4 +496,4 @@ https://public.tableau.com/app/profile/joyce.lee.how.yee
 
 ---
 
-⭐ If you find this project useful, feel free to explore the repository or connect with me.
+⭐ If you find this project useful, feel free to explore the repository.
